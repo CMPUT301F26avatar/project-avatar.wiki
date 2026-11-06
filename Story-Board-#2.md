@@ -2,7 +2,7 @@
 
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/60886d5e-c018-4609-ac8a-4743f5df2f50"
+    src="https://github.com/user-attachments/assets/eca936e9-bd25-4cec-b856-88857e18bef3"
     alt="SB2 Scan a QR Code and Decline"
     width="1000"
   />
