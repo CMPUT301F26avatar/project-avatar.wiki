@@ -1,0 +1,1 @@
+[Download the PDF Guide](CRC_Card_Design.pdf)
